@@ -1,0 +1,6 @@
+@HRMS1_HostAddress = http://localhost:5245
+
+GET {{HRMS1_HostAddress}}/api/Employees
+Accept: application/json
+
+###

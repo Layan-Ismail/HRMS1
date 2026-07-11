@@ -178,5 +178,3 @@ namespace HRMS1.Controllers
 //Type [FromBody] beside whatever you want to change into a Body (BUT only 1 parameter can be body)
 //HttpGet ==> only uses FromQuery
 //https : s --> siphers the body for max security; http : no sipher.
-
-//RESTful API
